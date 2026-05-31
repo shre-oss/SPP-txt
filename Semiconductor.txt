@@ -1,0 +1,280 @@
+CONDENSED MATTER PHYSICS
+
+Semiconductor Physics
+Fermi level determines the behavior of
+semiconductors and devices
+
+Transistors: A unique gift of Physics to the technology
+
+William Shockley
+
+World’s first transistor, 1947, Bell lab,
+Nobel prize in 1956
+
+World’s smallest transistor, 2000, IBM lab
+
+John Bardeen Walter Brattain
+
+Nobel 1956
+
+Integrated Circuits
+
+World’s first integrated circuit, Nobel prize
+in 2000
+
+Wood ant carrying a microchip that contains
+several million circuit elements
+
+Jack S. Kilby
+
+The Nobel Prize in Physics 2000
+
+Computers
+
+World’s first computer, ENIAC, 1946 required
+a building
+
+World’s latest computer can be held in
+the palm
+
+John Mauchly J. Presper Eckert
+American Physicist
+
+Semiconductor Physics is the basis of world of electronics
+
+Silicon diode
+
+Germanium diode
+
+Zener diode
+
+Thermistor
+
+LED
+
+Photodiode
+
+LDR
+
+Solar cell
+
+Bipolar junction
+transistor (BJT)
+
+Field Effect
+Transistor (FET)
+
+Silicon Controlled
+Rectifier (SCR)
+
+(Metal-Oxide
+Semiconductor FieldEffect Transistor)
+MOSFET
+
+Some Electrical Properties
+
+Energy Level Splitting
+
+• When atoms come together the electrons interact and energy levels split
+due to
+– Pauli’s exclusion principle
+– Overlapping of wavefunctions
+– Colombian interaction between electrons
+
+Energy Bands in Lithium and Beryllium
+
+Lithiu
+m
+
+Berylliu
+m
+
+Partially Filled Valance
+Band
+
+Overlapping of bands
+
+Energy Band Diagram: Group IV Elements
+
+Semiconductors
+
+Enrico Fermi
+Enrico Fermi(1901-1954): He was one of the rare Physicists who excelled in both
+theoretical as well as experimental Physics. In his relatively short span of life of
+only 53 years, he made significant contributions in the fields of statistical
+mechanics, nuclear physics and elementary particle physics. He, along with Paul
+Dirac developed a statistics for electrons which obey Pauli’s exclusion principle.
+This is known as Fermi Dirac statistics. Fermi is also known for his enormous
+contributions in nuclear physics. After the discovery of neutron by James
+Chadwick, Fermi attempted to produce transuranic elements by neutron
+bombardment and based on his results, he declared that slow neutrons were more
+effective in such reactions. This suggestion itself was responsible for discovery of
+highly explosive nuclear fission. Fermi became the first Physicist to build world’s
+first nuclear fission reactor in 1942, just four years after discovery of fission.
+Fermi also contributed in the field of elementary particle physics and is known for
+the discovery of weak interactions, one of the four prominent interactions in the
+physical world. He also contributed in the experimental and theoretical physics of
+neutrino. He received Nobel prize in Physics 1938 for his significant contributions
+in nuclear physics. Indeed he is considered as father of nuclear engineering. Nobel
+prize is only one of the several awards and honors bestowed on him. Electrons
+which obey Fermi Dirac statistics are termed as fermions in his honor. A new
+transuranic element having atomic number 100 is named fermium in his honor. A
+characteristic energy level describing the behavior of electrons in metals and
+semiconductors is also called Fermi level in his honor. Fermi also received several
+patents in the field of nuclear physics and several institutions have been given his
+name, one being Fermi lab in USA.
+
+Paul Dirac
+Paul Dirac: (1902-1984): He was a theoretical physicist who
+made significant contributions in quantum mechanics and
+quantum electrodynamics. He was a professor in University of
+Cambridge. He, along with Fermi, formulated Fermi Dirac
+statistics which describes the behavior of electrons (called
+fermions: the spin half particles) in metals and semiconductors.
+He formulated Schrodinger’s equation with relativistic
+considerations which is now called Dirac equation. The solution
+of this equation predicted that electrons have spin and they have
+antiparticles. Later on both these predictions were
+experimentally confirmed. The antiparticle of electron is called
+positron and it was experimentally observed by Carl Anderson in
+1932. He shared Nobel prize in Physics with Erwin Schrodinger
+in 1933. It is interesting to note that, the great Indian Physicist
+Homi Bhabha was his Ph.D. student. Although Paul Dirac
+obtained degree in electrical engineering, afterwards he turned to
+Physics during his doctoral studies. His Ph.D. thesis was based
+on quantum mechanics, the first ever thesis on this subject. He
+also proposed and investigated magnetic monopoles (yet to be
+observed). He also laid the foundations of superstring theory.
+His book named “Principles of Quantum Mechanics” is
+considered a landmark in the history of science. He also made
+significant contributions in quantum electrodynamics and also
+worked on quantization of gravitational field. He also provided
+theoretical basis for Pauli’s exclusion principle.
+
+Fermi Dirac Formula
+
+•
+
+Fermi Dirac Statistics; Interpreting Fermi level
+
+Fermi Dirac Statistics
+
+Energy Band Diagram: Copper
+
+Fermi Level in Semiconductors
+
+At T = 0 Fermi level is the highest
+occupied level and is situated at the
+top of the valance band
+
+At T = 0 Fermi level is the highest
+occupied level and is situated at the
+top of the valance band
+
+Intrinsic Semiconductors
+
+In intrinsic semiconductors at T = 0 K, all electrons are with their atoms. At T > 0 K, some
+electrons are thermally excited in to conduction band leaving equal number of holes in valance
+band Thus at T > 0 K Fermi level is like a center of gravity of electros in conduction band and
+holes in valance band when they are weighed w.r t their energy
+
+N Type of Semiconductor
+
+When silicon is doped with pentavalent impurity like phosphorous, its 4 valance
+electrons are engaged in covalent bonds but the fifth electron does not find a place in
+the bonds and so it is relative free. But it can be very easily excited into conduction band
+The energy levels of such electrons are situated just below the conduction band
+indicating that these electrons can be easily excited into conduction band. These energy
+levels are called as donor levels
+
+N type Semiconductor: Fermi levels
+
+Effect of Temperature and Doping level on energy
+band diagram of N Type semiconductor
+
+When temperature is increased Fermi
+level shifts down
+
+When doping level is increased
+dopant atoms come closer and
+interact strongly due to which
+splitting becomes stronger due to
+which the donor band and hence the
+Fermi level enters into conduction
+band
+
+P Type of Semiconductor
+
+When silicon is doped with trivalent impurities like aluminum, 3 valance electrons
+are engaged in covalent bonds but in the fourth covalent bond there occurs a
+deficiency of electron. This covalent bond becomes unstable. This instability can be
+removed only when the vacancy is filled .Thus electron is wanted here. Thus this
+‘hole’ behaves like a ‘electron attracting center’. Further when electric field is
+applied, this hole hops towards negative polarity and hence behave like a positive
+charge carrier
+Acceptor levels are created on the top of valance band. This is the energy required
+by an electron in silicon to jump in to the hole in the aluminium atom In another
+language it is an energy required to ionize a silicon atom so that the liberated
+electron moves to the hole.
+
+P type semiconductor: Fermi levels
+
+At 0 K the Fermi level is situated somewhere in the group of acceptor levels. When
+temperature is increased, the electrons excited in to conduction band due to which,
+Fermi level shifts up. But it will never reach at the center.
+
+Effect of Temperature and Doping level on energy
+band diagram of P Type semiconductor
+
+In P type, the Fermi level rises up
+with the temperature
+
+When doping level is increased,
+dopant to dopant interaction
+increases as they come close.
+Splitting becomes stronger hence
+acceptor levels along with Fermi
+level enter into valance band
+
+PN junction Diode just at the moment of its formation
+
+P side Fermi level is close to VB and N side Fermi level close to CB (center of
+gravity. This is a non-equilibrium situation. N side is energetically up than P
+
+Energy band diagram of a PN junction diode, a few
+moments after its formation
+
+Energy band diagram of PN
+junction under forward bias
+
+Energy band diagram of a reverse
+biased diode
+
+Forward bias: majority current from N to P
+Reverse bias: minority current from P to N
+Diode conducts well only in forward bias
+Figure (6.23): Energy band diagram of a reverse biased diode
+
+Transistor just at the moment of formation
+
+NPN: emitter (N) collector (N) Fermi levels are up Base (P) Fermi level is down…Nonequilibrium. . Electrons from emitter and collector must migrate towards P to take the Fermi
+levels close to P side Fermi level. Emitter and collector bands move up and base band moves
+down….energy barriers
+
+Unbiased transistor a few
+moments of its formation
+
+Fermi levels are
+equalized: no current
+Transistor consists of
+two back to back
+diodes
+
+Biased transistor
+
+Low input resistance
+and high output
+resistance…voltage
+amplification
+
+

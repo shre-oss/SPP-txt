@@ -1,0 +1,787 @@
+Semiconductor Physics
+
+Outline
+
+• Free Electron Theory.
+• Energy states in an Isolated Atom.
+• Density of states, Fermi Dirac Distribution.
+• Band Theory of Solids (VB, CB, Forbidden Band).
+• Classification of Solids on basis of Band Theory.
+• Fermi Energy Levels, Conductivity in Conductors
+and Semiconductors.
+• Semiconductor types – Intrinsic/ Extrinsic, n/p.
+• P-N Diode. Ideal Diode equation.
+• Solar Cell.
+• Hall Effect.
+
+Free Electron Theory
+• Atoms in a metallic solid are bound together by metallic
+bonds in which the valence electrons are free to move.
+• The free electrons moves randomly in solid in absence of
+electric field.
+• A regular periodic array of points in 3D is known as lattice.
+The ions are fixed to the lattice point.
+• Thermal vibration of ions at lattice
+points causes elastic waves in crystals.
+The energy of these lattice vibration is
+quantized and a quantum of these
+energy is known as phonon.
+• The free electron collides with ion
+cores which results in change in
+direction of velocity of these electrons.
+
+Free Electron Theory
+
+• Classical free electron theory was developed by
+Drude and Lorentz.
+• This theory was successful in explaining electrical
+conductivity of metals and Ohm’s law.
+• Assumptions of the theory:
+– The valence electrons are free to move inside the solid.
+– The electrostatic force of attraction between electron
+and ion core is negligible.
+– The electrostatic force of repulsion between electrons is
+negligible.
+– The electrons cannot escape from metals due to barrier
+potential. Inside the metal the potential is constant.
+– Kinetic theory of gases is applicable to electrons as they
+are freely moving. They obey Maxwell- Boltzmann
+distribution.
+
+Free-electron model of metals
+• The free-electron model assumes that electrons are completely free inside the
+metal, but that there are infinite potential-energy barriers at the surface. The 3D
+potential box from the previous chapter becomes the size of the entire lump of
+metal! For a cubic box, the energies are as we saw before:
+2 2
+2
+2
+2 
+E   nX  nY  nZ 
+
+2mL2
+
+• When L is large, these energies can be very small, and very close together.
+• The density of states, dn/dE, is the number of states per unit energy range.
+Consider a sphere in “quantum-number-space” of radius
+.
+2
+2
+2
+nrs  nX  nY  nZ
+The number of states in the sphere is just the volume
+n  43  nrs3
+• Because we are only dealing with positive numbers, though, we only have 1/8th
+of a sphere. Also, each n-combination can have electrons with spin ±½, so1 3
+twice as many. Finally, the number of states in the sphere-quadrant is n  3  nrs
+• The energy at the surface of the sphere is
+2 2
+2 
+E  nrs
+
+2mL2
+
+• So writing L3 = V, we have
+
+ 2m 
+n
+
+3/2
+
+VE 3/2
+
+3 2 3
+
+ 2m  V E1/2
+dn
+ g (E) 
+dE
+2 2 3
+3/2
+
+Energy state in an isolated Atom
+• The state of an electron is described by 4
+quantum numbers, n, l,ml, ms
+• The principle quantum number ‘n’ has integer
+values (1,2…) corresponds to K, L,M,N shells.
+• The orbital quantum number takes values from 0
+to n-1. s,p,d,f sub-shells (2,6,10,14) electrons
+respectively.
+• The magnetic quantum number takes values
+between –l to +l. The spin quantum number takes
+only 2 value, +1/2, -1/2
+• Pauli’s exclusion principle is followed, no 2
+electrons can occupy same set of quantum
+numbers.
+
+Fermi-Dirac distribution
+• The Fermi-Dirac distribution f(E) is the
+probability that a state with energy E is
+occupied by an electron.
+• The fraction of available states that are
+occupied at some temperature is denoted
+f(E). At absolute zero, all states up to
+some energy are filled (f(E) = 1), and that
+energy is called the Fermi energy EF0. As
+the temperature is increased, some
+electrons gain energy and go to higher
+states. The distribution of states is given
+by the Fermi-Dirac distribution:
+f ( E) 
+
+1
+e( E  EF )/ kT  1
+
+• This function is graphed for increasing
+temperature as shown at the right. It is a
+bit tricky, because for some materials (like
+semiconductors) EF itself varies with
+temperature, but for solid conductors we
+can make the assumption EF = EF0.
+
+Electron concentration and free-electron energy
+• We now have two quantities: the density of states between E and dE given by
+
+ 2m 
+g (E) 
+2
+
+3/2
+
+V
+
+E1/2
+
+2 3
+
+• and the fraction of states filled as a function of temperature:
+f ( E) 
+
+1
+e( E  EF )/ kT  1
+
+• We can combine these to find out the number dN of electrons with energies in the
+range dE as a function of temperature
+
+ 2m 
+dN  g ( E ) f ( E )dE 
+• From our earlier expression
+
+3/2
+
+V
+
+2 2 3
+
+ 2m 
+n
+
+3/2
+
+E1/2
+
+1
+e( E  EF )/ kT  1
+
+dE
+
+VE 3/2
+
+3 2 3
+
+•
+
+at absolute zero n = N (the total number of electrons) and E = EF0 (the Fermi
+energy at absolute zero, from which we can solve for EF0 as
+32/3  4/3 2  N 
+EF 0 
+ 
+2m  V 
+
+2/3
+
+N
+ electron concentration
+V
+
+Energy bands
+• The energy band concept, introduced in 1928, looks at
+how the outer energy levels of states in an atom vary with
+distance. When atoms are close enough together, the
+bands from one atom can join with another to permit lots
+of states in a closely spaced band of energy.
+• Some bands are filled, some are empty, and in some
+materials some are partially filled. In an insulator, there
+is a large gap between occupied states and the
+“conduction” band where electrons can move in a
+metallic state. In a conductor, some electrons are in the
+conduction band, and therefore can conduct electricity.
+
+□ Classification of Solids on the
+basis of band theory (presence & size of Eg )
+
+Large Gap
+Small Gap
+
+Insulators
+
+Semiconductors
+
+No Gap
+
+Conductors
+
+Semiconductors
+• A semiconductor has an electrical resistivity that
+is intermediate between those of good conductors
+and good insulators.
+
+Holes
+• A hole is a vacancy in a
+semiconductor.
+• A hole in the valence band
+behaves like a positively
+charged particle.
+• Figure at the right shows
+the motions of electrons in
+the conduction band and
+holes in the valence band
+with an applied electric
+field.
+
+□ Types of Semiconductors
+1] Intrinsic
+
+2] Extrinsic
+
+i) P-type extrinsic
+
+ii) N-type extrinsic
+
+Trivalence Impurity
+e.g.(13Al)
+Acceptor Impurity
+
+Pentavalence Impurity
+e.g.(15P)
+Donor Impurity
+
+Extrinsic Semiconductors :: n-type and p-type semiconductors
+
+• Figure (left) shows an n-type semiconductor,
+• Figure (right) shows a p-type semiconductor.
+
+Introduction to the concept of
+electrical conductivity
+□ Concept of Drift Velocity
+Piece of Conductor
+l
+
+Random Motion
+
++
+
+-
+
+External Electric Field
+
+Introduction to the concept of
+electrical conductivity
+□ Concept of Drift Velocity
+Piece of Conductor
+l
+
+Directed Motion
+
++
+
+-
+
+External Electric Field
+This directed motion is called as a drift.
+& velocity gained by electrons is called as is called drift velocity.
+
+Introduction to the concept of
+electrical conductivity
+□ Derivation for conductivity in
+conductors
+
+Important Points
+
+Mobility of Electrons (µe)
+
+Drift Velocity (ve)
+
+Important Equations
+□ v= µe E
+□ E= V/l
+□ I=nevA
+
+□ Final Equation
+
+□ σ=ne µe
+□ & J= σE
+
+Derivation for conductivity in
+semiconductors
+
+Important Equations
+I = Ie + Ip
+Ie = ne e ve A
+
+Ve= µe E
+
+Ip = np e vp A
+
+V p= µ p E
+
+Final Equations
+General Equation
+σ = e (ne µe + np µp)
+
+Conductivity in
+intrinsic sem.
+
+Conductivity in
+extrinsic sem.
+
+n e= n p = n i
+
+σi = e ni (µe + µp)
+N-type Extrinsic
+neµe>> npµp
+σn = e neµe
+σn = e ndµe
+
+P-type Extrinsic
+npµp>> neµe
+σp = e npµp
+σp = e naµp
+
+Fermi Level & Fermi Energy
+Conduction Band
+At 0k
+
+Completely Empty
+
+Fermi Level (EF)
+
+Valence Band
+
+Completely Filled
+
+*The Highest energy level in highest energy band
+containing electrons is called Fermi level and its
+corresponding energy is called as Fermi energy.
+
+Fermi Level & Fermi Energy in
+Intrinsic Semiconductor
+Conduction Band
+T>0k
+= 0k
+
+Fermi Level
+Valence Band
+
+□ In Semiconductor Fermi level acts as a
+reference level which lies between C.B.
+& V.B. & says that no. of electrons in
+C.B. are equal to no. of holes in V.B.
+
+Fermi Function:
+1
+
+□ P(E) =
+
+Fermi Function
+
+1+ e (E-EF kT)
+Position of Fermi level in intrinsic semiconductor
+
+EF= Ec + Ev / 2
+Conduction Band
+
+Fermi Level
+Valence Band
+
+Fermi Level in N type Extrinsic
+semiconductor:
+Conduction Band
+Donor Level (Ed)
+Fermi Level (EFN)
+
+T>0k
+= 0k
+
+EFi
+
+Valence Band
+
+Fermi Level in P type Extrinsic
+semiconductor:
+Conduction Band
+
+T>0k
+= 0k
+
+EFi
+Fermi Level (EFP)
+Acceptor Level (Ea)
+
+Valence Band
+
+Formation of p-n junction
+P
+
+N
+
+Formation of p-n junction
+P
+
+VB
+
+⮧⮧
+
+N
+
+}
+
+- +
+- +
+- +
+- +
+- +
+
+Depletion Region
+
+Biasing of p-n junction
+1) Forward Biasing
+
+P
+
+N
+
+- +
+- +
+- +
+- +
+- +
++
+
+-
+
+Biasing of p-n junction
+2) Reverse Biasing
+
+P
+
+N
+
+- +
+- +
+- +
+- +
+- +
+- +
+
+Band Picture in Diode
+P
+
+N
+EF
+N
+
+EFp
+
+Band Picture in Diode
+P
+
+N
+
+Band Picture in Diode at
+Unbiased Condition
+P
+
+N
+
+(eVB)
+
+Band Picture in Diode after
+Forward Biasing
+N
+
+P
+
+P
+
+N
+
++
+
+V
+
+Band Picture in Diode after
+Forward Biasing
+N
+
+P
+
+P
+
+N
+
+-
+
++
+V
+(eVB – eV)
+
+(eV)
+
+Band Picture in Diode after
+Reverse Biasing
+N
+
+P
+
+P
+
+N
+
+- +
+V
+
+Band Picture in Diode after
+Reverse Biasing
+N
+
+P
+
+P
+
+N
+
+- +
+V
+(eVB + eV)
+
+(eV)
+
+Diode Ideal Characteristics
+• In Forward and Reverse Bias
+
+• Read the equation derivation from the notes.
+
+Solar Cell
+□ Solar cell is a device which
+converts light energy direct
+into electricity.
+□ Basic principle is
+photoelectric effect.
+
+Working of solar Cell
+(Neutral) P
+
+C.B.
+
+V.B.
+
+VB
+
+⮧⮧
+
+N (Neutral)
+
+}
+
+- +
+- +
+- +
+- +
+- +
+
+Depletion Region
+
+C.B.
+
+V.B.
+
+Working of solar Cell
+(Neutral)
+(Electrically
++ve) P
+
+C.B.
+
+V.B.
+
+VB
+
+⮧⮧
+
+(Electrically –ve)
+N (Neutral)
+
+}
+
+- +
+- +
+- +
+- +
+- +
+
+Depletion Region
+
+Minority charge carriers
+
+C.B.
+
+V.B.
+
+Hall Effect and It’s application
+
+Discovery of Hall Effect
+• Prof. Edwin Hall– 1879
+• American Physicist
+• Discovered ~141 years ago
+(still relevant)
+• Tremendous Application –
+• Sensors in – IoT, Washing Machines, Phone,
+gadgets.
+
+Aren’t you curious to know more about it?
+Reference: Wikipedia, hyperphysics
+
+45
+
+Hall Effect Principle
+•Lorentz Force:
+F = q[E + (v x B)]
+𝑉𝐻 = 𝑅𝐻 𝑑 𝐽 𝐵
+
+•Hall voltage is produced by charge accumulation on sidewalls
+•Charge accumulation balances Lorentz Force
+•Charge accumulation increases resistance
+46
+
+Applications of Hall Sensor
+1) Magnetic field measurement
+Hall Sensor
+
+N
+
+S
+
+N
+
+S
+
+2) Current sensor (non-invasive)
+
+Cross-section of
+current carrying
+conductor
+
+B
+
+Magnetic field loop
+
+×I
+
+Hall Sensor
+
+51
+
+3) RPM measurement
+Magnet
+Motor
+
+Hall Sensor
+
+Shaft
+4) Proximity switch
+Magnet
+dthreshold
+Hall Sensor
+(Fixed)
+Moving Part
+
+52
+
+Hall Effect Summary
+• Hall Effect –
+– When a magnetic field B is applied perpendicular to
+the current I in a material, a voltage VH (also known as
+Hall voltage) is generated which is perpendicular to
+both the applied current and the applied magnetic
+field.
+
+• Applications –
+– Magnetic field measurement
+– Current sensor
+– RPM measurement
+– Proximity switch
+53
+
+What is a transistor?
+• A transistor is a 3 terminal electronic device made of
+semiconductor material.
+• Transistors have many uses, including amplification, switching,
+voltage regulation, and the modulation of signals
+
+Bipolar Transistor
+• A transistor is basically a Si or Ge crystal containing three
+separate regions.
+
+Architecture of BJTs
+• The bipolar junction transistor (BJT) is constructed with
+three doped semiconductor regions separated by two pn
+junctions
+• Regions are called emitter, base and collector
+
+Bipolar Transistor
+• The depletion layers do not have the same width,
+because different regions have different doping levels.
+
+Biasing
+• If both the junctions are forward biased free electrons enter
+the emitter and collector of the transistor, joins at the base
+and come out of the base.
+
+• If both the junction are reverse biased then small currents
+flows through both junctions only due to thermally produced
+minority carriers and surface leakage.
+
+Biasing
+• When the emitter junction is forward biased and
+collector junction is reverse biased then one expect large
+emitter current and small collector current but collector
+current is almost as large as emitter current.
+
+Transistor Current
+
+• The total current flowing into the transistor must be equal to the
+total current flowing out of it.
+
+𝐼𝐸 = 𝐼𝐶 + 𝐼𝐵
+
+Transistor Applications
+• Switching
+• Amplification
+• Variable Resistor
+• Impedance Matching
+• Voltage Regulation
+
+Basic circuits of BJT
+
+Operation of BJTs
+• BJT will operates in one of following four
+region
+– Cutoff region (for digital circuit)
+– Saturation region (for digital circuit)
+– Linear (active) region (to be an amplifier)
+– Breakdown region (always be a disaster)
+
+Operation of BJTs
+
+

@@ -1,0 +1,1270 @@
+Solid State Physics
+
+Solid
+
+(State of Matter or densely packed collection of atoms)
+
+Insulators: Resistivity ≈ 1010 to 1022 ohm-cm
+Conductors: Resistivity ≈ 10-4 to 10-6 ohm-cm
+Semiconductors: Resistivity ≈ 106 ohm-cm
+
+Properties of Solid:
+Electrical, Optical, Magnetic and Dielectric
+
+Classification of solids on the basis of energy band gap
+
+Eg > 5 eV
+
+Eg < 2 eV
+
+Eg = 0 eV
+
+Formation of energy bands in solids
+Isolated atom: Energy levels are discrete and sharp
+Atoms in solid: Energy splits into number of energy levels according Pauli’s exclusion principle
+
+Band Theory of Solids
+
+Conduction Band:
+The energy band hosting the free electrons capable for electrical conduction is called
+conduction band.
+Valence Band:
+The energy band occupied by valence electrons that can be incorporated into conduction band
+is called valence band
+Forbidden Gap:
+The energy interval between the top edge of valence band and the bottom edge of the
+conduction band is called forbidden or energy gap
+The minimum energy required to transfer the electron from VB to CB.
+
+Free Electron Theory of Metals
+ Classical electron theory: Drude and Lorentz
+ Behaviour of valence electrons in metallic solid: conduction electrons are completely free
+ Free electrons: electron gas; move inside the metal without collision
+ Electron velocity in metal: Maxwell-Boltzman distribution (velocity like gas molecules)
+ Kinetic energy of electron: 3 kT/2 at temperature T (same as gas molecules)
+ Motion of electrons: Random in absence of electric field (like gas molecules)
+ In presence of electric field: Electron will move opposite to the direction of electric field with drift velocity with
+velocity of random motion
+ Electrostatic force of attraction between free electron and ion cores: negligible
+ Mean free path: Average distance between two successive collisions
+ Temperature increases – collision increases- resistivity increases
+
+Failure of Classical Free Electron Theory
+
+1. It predicts, resistivity is directly proportional to square root of absolute temperature,
+Experimentally, directly proportional to the absolute temperature
+2. It shows larger conductivity for divalent and trivalent atoms (Zn and Al) compared to
+monovalent atoms (Cu and Ag)
+Experimentally, Cu and Ag are good conductors
+
+Quantum mechanical free electron theory
+ Proposed by Sommerfeld
+ Distribution of electrons: Fermi-Dirac distribution (Pauli’s exclusion
+principle)
+ P.E. of electron at rest inside metal is lower than that of electron outside
+the metal at RT (Potential inside conductor is zero)
+ Classification of solid on band theory: metal, semiconductor, insulator
+1. According to quantum free electron theory the electrons follow ……… distribution of energy.
+a) binomial
+b) Maxwell-Boltzmann
+c) Fermi-Dirac
+d) Bose-Einstein
+
+2. According to classical free electron theory the electrons follow ……… distribution of energy.
+a) Binomial
+b) Maxwell-Boltzmann
+c) Fermi-Dirac
+d) Bose-Einstein
+
+3. According to classical free electron theory the electrons …………… in absence of external electric field.
+a) remain at rest
+b) move randomly
+c) have drift velocity
+d) none of the above
+
+4. The classical free electron theory of metals was initiated by …………………
+a) Pauli
+
+b) Summerfield
+
+c) Lorentz and Drude
+
+d) Fermi-Dirac
+
+Electrical Conductivity
+Conductivity: number of charge carriers present in material
+
+Conductivity of Metals/Conductors
+According to Free Electron theory : Electrons move freely
+Conductor in absence of electric field: random motion of electrons
+Presence of electric field: electron motion in one direction (current will flow)
+Drift velocity : Vd = μe E,
+
+R = ρl/A
+
+Consider, n = number of free electrons per unit volume
+
+ρ = 1/ n μe e
+
+V = applied voltage
+l = length of conductor
+E = electric field
+The total charge present in solid : nAvde (rate of flow of charge)
+
+σ = n μe e
+
+Conductivity of Semiconductors (intrinsic and extrinsic)
+Total current flow : electrons and holes
+Consider, ne = number of electrons in CB
+nh = number of holes in VB
+μe = electron mobility
+μh = hole mobility
+ve = drift velocity of electrons
+
+R = l/Ae (μene + μhnh)
+
+vh = drift velocity of holes
+V = applied voltage
+l = length of conductor
+E = electric field
+A = cross section area
+
+ρ = 1/ e (μene + μhnh)
+σ = e (μene + μhnh)
+
+Effect of external factors on conductivity
+ Why external factors affect the conductivity?
+Conductivity is directly proportional to charge concentration in solid
+
+1. Temperature
+2. Light
+3. Impurity
+
+Resistivity
+Metal
+
+Temperature
+
+Light
+
+Impurity
+
+Increases
+
+Constant
+
+Increases
+
+Semiconductor Decreases
+
+Decreases
+
+Decreases
+
+1. Calculate the conductivity of pure silicon at RT when the concentration of carriers is 1.6 x 10 10 /cm3
+
+Given:
+
+ni = 1.6 x 1010 /cm3
+μe = 1500 cm2/volt-sec
+μh = 500 cm2/volt-sec
+
+Formula:
+
+σ = e (μene + μhnh)
+σi = e ni (μe + μh)
+
+Ans:
+
+σ = 5.12 x 10-6 mho/cm
+
+2. Calculate the current produced in a small Germanium plate of area 1 cm 2 and thickness 0.3 mm when
+P.D. of 2 V is applied across the faces
+
+Given:
+
+ni = 2 x 1019 /m3
+μe = 0.36 m2/volt-sec
+μh = 0.17 m2/volt-sec
+e = 1.6 x 10-19 C
+A = 1 x 10-4 m2
+L = 0.3 x 10-3 m
+
+Formula:
+
+I = nie E A (μe + μh)
+I = e A ni(μe+ μh) V/L
+
+Ans:
+
+I = 1.13 A
+
+3. The resistivity of an n-type semiconductor is 10-6 ohm-cm. Calculate the number of donors atom
+which must be added to obtain the resistivity
+Given:
+
+μe = 1000 cm2/volt-sec
+ρ = 10-6 ohm-cm
+
+Formula:
+
+ρ = 1/ e (μene + μhnh)
+
+For n-type (when concentration of donor atom is more), ne = nd
+ρ = 1/ eμend
+
+Ans:
+
+nd = 6.25 x 1021 atoms
+
+4. Calculate the number of acceptors to be added to a Ge sample to obtain the
+resistivity of 20 ohm-cm.
+Given : μ = 1700 cm2 /V. sec
+
+ρ = 1/ nae μ
+na = 1.83 X 1014 /cm3
+
+Calculate the free electron density in copper, if each copper atom donates one electron to the conduction band.
+(Properties of copper: Density = 8.96 gm/cc, atomic weight 63.5 and Avogadro’s number = 6.02×10 23
+atoms/mole).
+63.5 gm of copper contains 6.023 × 1023 atoms
+
+1gm of copper = 6.023 × 1023/63 .5 = Z atoms/gm
+
+8.96 gm/cc of copper = 8.96 (gm/cc) x Z (atoms/gm)
+ne= 8.5 × 1022 electron /cc
+
+Calculate the conductivity of copper, for which μe = 34.8 cm2/V-s and Density = 8.96 gm/cc. Assume that there
+is one free electron per atom. Atomic weight = 63.5. If an electric field of 10 V/cm is applied, find the average
+velocity of free electrons.
+
+ne= 8.5 × 1022 electron /cc ………………….from
+last question
+σ = e μene = 47.3 x 104 mho/cm
+vd = μe E = 348 cm/s
+
+Calculate the conductivity of a Ge sample if donor impurity added to the extent of one part in
+107 Ge atoms at RT.
+
+Given:
+
+Formula:
+
+Na = 6.02 X 1023 atoms /gm-mole
+Atomic weight of Ge = 72.6
+density = 5.32 gm/cc
+mobility μe = 3800cm2/V-sec
+σ = endμe
+
+Concentration of Ge atoms = (Avogadros no. X density) /Atomic weight = 4.41 x 10 22 atoms/cm3
+Since there is one donor atom per 107 Ge atoms (107 : 1)
+nd= Concentration of atoms/ (107) = 4.41 x 1015 /cc
+Ans:
+
+σ = 2.68 mho/cm
+
+Intrinsic Si is doped with phosphorus with atomic ratio of 10 8 (Si): 1(P). Calculate the conductivity of N
+type Si thus formed.
+
+Given:
+
+μe = 1400 cm2V/s
+Atomic weight of Si = 28.085
+A. No. = 6.022 X 1023 atoms/mole
+density of Si = 2.3 gm/cm3
+
+Formula:
+
+σ = endμe
+
+Concentration of Si atoms = (Avogadros no. X density) /Atomic weight
+Since there is one donor atom per 108 Si atoms then
+nd = Concentration of atoms/108
+Ans:
+
+σ = 0.112 mho/cm
+
+Find the drift velocity for the electron in silver wire of radius 1.00 mm and carrying a current of
+2A. Density of silver is 10.5 g/cm3
+Given:
+
+r = 1 mm
+I = 2A
+density = 10.5g/cm3
+A.W of Ag = 108
+
+Formula:
+
+I = neAvd
+vd = I/neA
+A = πr2 (area of wire)
+
+What is n?
+Concentration of Ag atoms = (Avogadros no. X density) /Atomic weight
+
+v = 7 X 10-4 m/s
+
+Density of States (DOS)
+Total number of available states per unit energy and per unit volume within particular band
+The states available for electrons to occupy
+Conduction band: how many states for electrons
+Valence band: how many states for holes
+
+g (E) dE = no. of states per unit volume in energy interval E and E + dE
+The density of states increases with increasing energy from bottom of band
+
+Fermi Energy or Fermi Level
+The highest occupied energy level of electrons at absolute zero temperature is
+called Fermi level (EF)
+Fermi level in metals
+At 0 K,
+All levels full upto EF and empty above EF
+At high temperature,
+Electrons are present in higher energy state
+
+Fermi level in Semiconductors
+
+Fermi-Dirac Probability Distribution Function
+Maxwell-Boltzman distribution: non-interacting particles, distinguished (gas molecules)
+Electrons are interacting particles: can not distinguished (fermions), Pauli’s exclusion principle
+
+Fermi-Dirac distribution
+
+What is the probability of occupancy of electron in given energy state as function of temperature
+
+1.
+
+At T = 0 K, and E < EF
+
+F(E) = 1
+All the energy states below Fermi level are full and therefore occupation probability of electrons is 1 or 100%
+
+2.
+
+At T = 0 K, and E > EF
+
+F(E) = 0
+All the energy states above Fermi level are unoccupied and occupation probability is 0
+3.
+
+At any temperature (T > 0 K) , and E = EF
+
+F(E) = 1/2
+The energy state with 50% probability
+
+Probability of occupation
+F (E)
+
+F (E)
+
+E
+
+Fermi level in Intrinsic Semiconductors
+
+ At 0 K, valence band is completely filled and conduction band is empty
+ C.B. energy = EC and V. B. = EV
+ At T > 0K,
+
+nc = number of electrons in CB
+nv = number of electrons in VB
+N = nc + nv, total number of electrons
+
+According probability function,
+
+P (Ec) = nc / N
+nc = N P (Ec)
+
+Fermi level in Intrinsic Semiconductors
+
+Fermi level in Extrinsic Semiconductors
+a) Position of Fermi level in n-type semiconductor
+ Pentavalent impurity (donors): more number of electrons than holes
+ Fermi level will shift upward
+ Donor energy level near to bottom of CB
+ At 0K, donor levels are occupied and no electrons in CB
+ P (E) = 1 up to donor level and P(E) = 0 at CB
+ Fermi level, Ed < EF < EC
+
+b)
+
+Position of Fermi level in p-type semiconductor
+
+ Acceptors impurity: more number of holes than electrons
+ Fermi level will shift downward
+ Acceptor energy level near to top of VB
+
+ At 0 K,
+
+Fermi level, EV < EF < Ea
+
+Effect of Temperature and Doping Concentration on Fermi Level
+1. Effect of temperature on n-type semiconductor
+At low temperature:
+ Fermi level lies between EC and Ed
+With increase in temperature:
+ Electron transfer from donor atom to CB
+ Density of electron in CB will increase
+ Donor level and Fermi level will decrease
+At high temperature:
+ Electron-hole pair generation
+ Number of electron and holes will be same
+ Extrinsic transforms to intrinsic
+
+2. Effect of temperature on p-type semiconductor
+At low temperature:
+ Fermi level lies between Ev and Ea
+With increase in temperature:
+ Electron transfer from VB atom to acceptor level: hole created
+ Density of electron in acceptor atom will increase
+ Fermi level will start to increase and will shift upward
+At high temperature:
+ Electron-hole pair generation
+ Number of electron and holes will be same
+ Extrinsic transforms to intrinsic
+
+1. Effect of doping concentration on n-type semiconductor
+ Donor atom : discrete energy levels due to low concentration below the CB
+ High concentration: interaction between atom increases
+ Energy level of donor atoms splits: band
+ At very high concentration: band become broaden and overlap with CB
+ Fermi level: shifts upward near to CB
+ Fermi level moves into CB: with further increasing doping concentration
+
+2. Effect of doping concentration on p-type semiconductor
+ Acceptor atom : discrete energy levels due to low concentration above the VB
+ High concentration: interaction between atom increases
+ Energy level of acceptor atoms splits: band formed
+ At very high concentration: band become broaden and overlap with VB
+ Fermi level: shifts downward near to VB
+ Fermi level moves into VB: with further increasing doping concentration
+
+Drift Current and Diffusion Current
+
+Drift Current:
+Current flowing through material in presence of electric field
+
+Diffusion Current:
+ Carrier concentration gradient: number of charge carriers (electrons or holes) are uneven
+ Transfer of charge carrier from concentration of high to low region
+ Directional movement of charge carriers : current (diffusion)
+ After even distribution: electric field required for diffusion current
+
+P-N Junction Diode
+Diode:
+Two terminal device with cathode and anode
+
+P-N junction diode: P type and N-type semiconductor together and forms a junction
+ Diffusion
+ Depletion layer or space charge region
+ Potential barrier or barrier height (V0)
+
+Energy Band Diagram of P-N Junction Diode with and without Potential
+
+a) Zero bias : No potential
+
+ CB and VB of P-type semiconductor: shift upward
+ CB shift: potential difference of eVB over CB of N-type
+ Fermi level: equilibrium
+
+b)
+
+Forward bias
+
+ P-type : positive and N-type: negative
+ Energy of electrons in N-side: increases by eV, V-applied voltage
+ Reduction of potential barrier by e (VB-V)
+ Electrons can easily cross the junction
+ External potential > Barrier potential : current flow
+
+c) Reverse bias
+
+ P-type : negative and N-type: positive
+ Electrons energy will decrease by eV
+ Potential barrier will increase by e (VB+V): width of depletion layer increase
+ Majority charge carriers (electrons and hole) can not cross the junction
+ External potential > Barrier potential : current flow due to minority charge carriers
+
+Transistor
+ Transistor : transfer of resistor or voltage and current
+ Construction: two p-n junction diode with three layers
+ Three layers: Emitter, Base, and Collector
+ Bipolar transistor: current flow due to electrons and holes
+ Impurity doping and concentration is different for three layers
+ Applications: switch or amplifier
+ Two types: N-P-N transistor and P-N-P transistor
+
+Emitter
+
+Base
+
+Collector
+
+N or P type
+
+Depending on emitter
+
+Same as emitter
+
+Size: large
+
+thin
+
+Very large
+
+Heavily doped
+
+Lightly doped
+
+Lightly doped
+
+Supply majority charge
+carriers to base
+
+Control current flow
+
+Collect majority charge
+carriers emitted by
+emitter
+
+Always in forward bias
+
+-
+
+Always in reverse bias
+
+Construction of transistor
+1. N-P-N Transistor
+
+2. P-N-P Transistor
+
+Working of Transistor
+1. N-P-N Transistor
+ Emitter-base junction: forward bias (VBE)
+ Emitter current (IE): increases due to reduction
+in potential barrier
+ Electrons flow from emitter to base
+ Base current (IB): Recombination of electrons
+(emitter) and holes (base)
+ Electrons will pass through base to collector:
+base is thin and low doping
+ Collector current (IC): Transmitted electrons
+will attracted by VBC (reverse bias)
+
+Current flow due to electrons
+(majority charge carriers)
+
+2. P-N-P Transistor
+
+ Emitter-base junction: forward bias (VBE)
+ Emitter current (IE): increases due to reduction
+in potential barrier
+ Holes flow from emitter to base
+ Base current (IB): Recombination of electrons
+(emitter) and holes (base)
+ Holes will pass through base to collector: base is
+thin and low doping
+ Collector current (IC): Transmitted holes will
+attracted by VBC (reverse bias)
+
+Current flow due to holes
+(majority charge carriers)
+
+Energy Band Diagram of N-P-N Transistor
+No Bias N-P-N Transistor
+
+Fermi level equilibrium condition
+
+Biased N-P-N Transistor
+ Emitter-base: Forward bias
+ Electron energy will increase by eVBE
+ Potential barrier will decrease by e(VB-VBE)
+ Fermi level: shift upward
+ Base-collector: Reverse bias
+ Electron energy will decrease by eVBC
+ Potential Barrier increase by e(VB+ VBC)
+ Fermi level: shift downward
+
+Hall Effect
+
+Edwin Hall : 1879
+
+1. To determine type of semiconductor
+2. Charge carrier concentration (density)
+3. Mobility and sign of electrons or holes
+
+When current carrying conductor is placed in transverse magnetic field (B), an electric field
+E is induced in the direction perpendicular to both current (I) and magnetic filed (B)
+
+y
+ length: L
+ thickness: t
+ width: w
+ magnetic field: B (z-direction)
+ current: I (x-direction)
+ electron: flowing –x direction
+ charge: e with velocity v-x
+The force acting on charge particle
+
+Lorentz force, Fy = (e) (v-x X Bz)
+F = -y direction
+
+x
+z
+
+The force due to built up electric field (EH)
+
+Fy = (-e) E-y
+F = y direction
+
+Lorentz force = F due to E
+(steady state position or no accumulation of charges)
+
+i.
+
+evB = eEH
+
+i.
+
+J/en (B) = VH/t
+
+ii. EH = VH / t
+
+ii. J = I/wt
+
+iii. vB = VH / t
+
+iii. IB/wtqn = VH/t
+
+iv. I = enAv, A = (w) X (t)
+
+iv. IB/wqn = VH
+
+v.
+
+v. 1/en = VH w/IB
+
+J = I/A; J = env
+
+vi. v = J/en
+
+vi. RH = 1/en = VH w/IB
+RH = Hall coefficient
+
+i.
+
+J = qnv
+
+ii. v (drift velocity) = μE
+iii. J = qnμnE; J = σE
+iv. σ = qnμn, but 1/qn = RH
+v.
+
+σ = (1/RH) μn
+
+vi. μn = σ RH
+
+N-type semiconductor
+i.
+
+RH = 1/en = VH w/IB
+
+i.
+
+RH = 1/ep = VH w/IB
+
+ii. VH = BI/net
+
+ii. p = BI/ewVH
+
+iii. n = BI/ewVH
+
+iii. μp = σ RH
+
+iv. μn = σ RH
+Applications
+1.
+2.
+3.
+
+P-type semiconductor
+
+Measuring carrier concentration
+Measuring mobility
+RH = + ve : P-type and RH = -ve: Ntype
+
+Solar Cell/Photovoltaic Cell
+It is P-N junction which converts light energy into electrical energy.
+Operation of solar cell
+1. Absorption of light to generate electron-hole pairs
+2. Separation of charge carriers
+3. Extraction of these carriers to external circuit
+
+Construction and Working
+ P-N junction diode in glass material
+ Thickness of P and N is very small to avoid recombination
+ Doping is heavy to get large photo-voltage
+ Metal contacts on both sides
+
+ P-N junction
+ Solar light incident: P-N junction
+ Energy hν > Eg; absorption takes place
+
+hν
+P
+N
+
+ Electron-hole pairs generated in both P and N type
+ These charge carriers reach to depletion layer by diffusion
+ Separated by external field
+VOC : Open circuit voltage : accumulation of electrons and holes on two sides gives maximum voltage
+ISC: Short circuit current : maximum current flow
+
+Parameters affect the solar cell efficiency
+ Intensity of light affects the current
+ Surface area of cell
+
+Efficiency (η) = Output/Input
+
+Ideal Power : maximum current X maximum voltage
+
+At, VOC: max; ISC: zero
+ISC: max; VOC: zero
+Power output or maximum power output ?
+
+Ideal power will be zero: It will not give
+maximum power from solar cell
+
+I-V Characteristics of Solar Cell
+ Variation of load resistance (RL) : voltage and current measurement
+ RL maximum: high voltage and less current
+ RL minimum: less voltage and high current
+
+Vm : maximum voltage
+Im: maximum current
+
+Calculate the energy gap of Si, given that it is transparent to radiation of wavelength
+greater than 11000 A0
+
+Given:
+
+λ = 11000 A0
+
+Formula:
+
+Eg = hν = hc/ λ
+
+Ans:
+
+1.13 eV
+
+Calculate the mobility of charge carriers in a doped Si whose conductivity is 100 per ohm-m and
+Hall coefficient is 3.6 X 10-4 m3/Coulomb
+
+Given:
+
+σ = 100 per ohm-m
+RH = 3.6 X 10-4 m3/Coulomb
+
+Formula:
+
+μ = σ RH
+
+Ans:
+
+0.036 m2/V-sec
+
+A slab of Si 2 cm in length 1.5 cm wide and 2mm thick is applied with magnetic field of 0.4T along its
+thickness. When a current of 75A flows along the length, the voltage measured across the width is 0.81 mV.
+Calculate the concentration of mobile electrons in Si.
+
+Given:
+
+l = 2cm
+w = 1.5 cm
+t = 2mm
+B = 0.4T
+I = 75A
+VH = 0.81 mV
+
+Formula:
+
+VH = IB/wqn
+n = IB/wqV
+
+Ans:
+
+1.54 X 1025 /m3
+
+The Hall coefficient of specimen of a Si is found to be 3.66 X 10 4 m3/C. The resistivity of specimen is
+8.93 X 10-3 ohm-m. Determine the mobility of the charge carriers.
+
+Given:
+
+ρ = 8.93 X 10-3
+RH = 3.66 X 104 m3/C
+
+Formula:
+
+RH = 1/qn and σ = qnμ
+ρ = 1/qnμ = RH / μ
+μ = RH / ρ
+
+Ans:
+
+4.098 X 10-2 m2/V-sec
+
+Calculate the number of acceptors to be added to a Ge sample to obtain resistivity of 10 ohm-cm
+Given:
+
+μ = 1700 cm2/volt-sec
+ρ = 10 ohm-cm
+
+Formula: ρ = 1/ (μnae)
+na = 1/(ρμe)
+Ans:
+
+3.6 X 1014 /cm3
+
+A silver wire is in the form of a ribbon 0.5 cm wide and 0.1 mm thick. When a current of 2A passes through
+the ribbon perpendicular to a 0.8t magnetic field, how large Hall voltage is produced along the width?
+The density of silver is 10.5 g/cm3
+
+Given:
+
+w = 0.5 cm
+t = 0.1 mm
+I = 2A
+B = 0.8 T
+density = 10.5 g/cm3
+
+Formula:
+
+VH =
+
+At absolute zero temperature, Si acts as?
+a) non-metal
+
+b) metal
+
+c) insulator
+
+d) none of these
+
+Ans : c
+
+Elements in crystalline solid give rise to ………
+spectrum.
+a) band
+b) line
+c) continuous
+d) all the above
+
+Ans : a
+
+In solids there is significant interaction between ………. electrons of different
+atoms.
+a) innermost
+b) free
+c) outermost
+
+d) all the above
+
+Ans : c
+
+Which is the correct ordering of the band gaps within the group 14
+elements?
+a) Diamond > silicon < germanium
+b) Diamond > silicon > germanium
+c) Diamond < silicon > germanium
+d) Diamond < silicon < germanium
+
+Ans : b
+
+If N atoms are brought close together to form a solid, the s energy band
+can accommodate ………… electrons.
+a) N
+
+b) 2 N
+
+Ans : b
+
+c) 6 N
+
+d) 8 N
+
+If N atoms are brought close together to form a solid, the p energy
+band can accommodate ………… electrons.
+a) N
+
+b) 2 N
+
+Ans : c
+
+c) 6 N
+
+d) 8 N
+
+What is the origin of energy bands in solids?
+a) Atomic mass
+
+b) Temperature
+
+c) Closely packed periodic structure of solid
+
+d) Atomic number of atoms in solid
+
+Ans : c
+
+An energy band is ………….
+a) a set of continuous energies
+b) a set of closely spaced allowed energy levels
+c) a set of widely spaced allowed energy levels
+d) none of the above
+
+Ans : b
+
+Valence band of a semiconductor at temperatures above 0 K will be
+………
+a) completely filled
+b) partially filled
+c) completely empty
+d) either completely filled or completely empty
+
+Ans : b
+
+The donor impurity levels lie ……….
+a) just above the valence band
+b) just below the conduction band
+c) at the centre of forbidden band
+d) just above the conduction band
+
+Ans : b
+
+Conduction band of a semiconductor at 0 K will be
+………………
+a) completely filled
+b) partially filled
+c) completely empty
+d) either completely filled or completely empty
+
+Ans : c
+
+According to classical free electron theory the electrons …………… in absence of
+external electric field.
+a) remain at rest
+b) move randomly
+c) have drift velocity
+d) none of the above
+
+Ans : b
+
+According to quantum free electron theory the electrons follow ……… distribution of
+energy.
+a) binomial
+b) Maxwell-Boltzmann
+c) Fermi-Dirac
+d) Bose-Einstein
+
+Ans : c
+
+When N-type semiconductor is heated,
+a) number of free electrons increases while that of holes decreases
+b) number of holes increases while that of electrons decreases
+c) number of electrons and holes remain same
+d) number of electron and holes increases equally
+
+Ans : d
+
+A piece of copper and other of germanium are cooled from the room
+temperature to 80K, then
+a) resistance of each will increase
+b) resistance of copper will decrease
+c) the resistance of copper will increase while that of germanium will decrease
+d) the resistance of copper will decrease while that of germanium will increase
+
+Ans : d
+
+If the drift velocity of holes under a field gradient of 100 V/m is 5m/s, the mobility (in
+the same SI units)is ………
+a) 0.05
+b) 0.55
+c) 500
+
+d) None of the above
+
+Ans : a
+
+Mobility of holes is ___________ mobility of electrons in intrinsic semiconductors.
+a) Equal to
+
+Ans : c
+
+b) Greater than
+
+c) Less than
+
+d) Can not define
+
+Which of the following have a positive temperature coefficient of
+resistance?
+a) Good conductor
+b) Semiconductor
+c) Insulators
+
+d) Both semiconductors and insulators
+
+Ans : a
+
+If a free electron moves towards right and combines with a
+hole, the hole ………
+a) moves towards right
+b) moves towards left
+c) remains at the same place
+d) is neutralized
+
+Ans : d
+
+The value of Fermi Function at 0K for E < EF is
+………….
+a) 0
+
+b)
+
+Ans : b
+
+1
+
+c) 0.5
+
+d) 0.75
+
+The value of Fermi Function at T > 0K for E = EF is ………….
+a) 0
+
+Ans : c
+
+b) 1
+
+c) 0.5
+
+d) 0.75
+
+Fermi level for extrinsic semiconductor depends on
+a) Donor element b) Impurity concentration
+
+Ans : d
+
+c) Temperature
+
+d) All
+
+When we increase the temperature of extrinsic semiconductor, after a
+certain temperature it behaves like ……
+a) an insulator
+b) an intrinsic semiconductor
+c) a conductor
+d) a superconductor
+
+Ans : b
+
+The Fermi level shifts …………. in n-type semiconductor with
+increase in impurity concentration.
+a) upwards
+b) downwards
+c) neither upward nor downward
+d) none of the above
+
+Ans : a
+
+In a p-type semiconductor, the Fermi level at T > 0K is ……………
+a) between valence band and acceptor levels
+b) between acceptor levels and intrinsic Fermi level
+c) between intrinsic Fermi level and donor level
+d) between donor level and conduction band
+
+Ans : b
+
+In forward bias, the width of potential barrier in a p-n junction diode?
+a) increases
+b) decreases
+c) remains constant
+d) first increases then decreases
+
+Ans : b
+
+In a biased n-p-n transistor, the Fermi level of collector ………..with
+respect to that in base.
+a) remains at the same level
+b) shifts upwards
+c) shifts downwards
+d) first shifts up and then down
+
+Ans : c
+
+When the load resistance connected across the solar cell is infinite, we get
+…………….
+
+a) open circuit current
+b) open circuit voltage
+c) short circuit current
+d) short circuit voltage
+
+Ans : b
+
+A semiconductor is doped with donor impurity is
+a) p type
+
+b) n type
+
+c)npn type
+
+d)pnp type
+
+Ans : b
+
+In a p type semiconductor, the acceptor valence band is
+a) above the conduction band of the host crystal
+b) below the conduction band of the crystal
+c) above the valence band of the crystal
+d) below the conduction band of the crystal
+
+Ans : c
+
+A long specimen of p-type semiconductor material:
+a) Is positively charged
+b) Is electrically neutral
+c) Has an electric field directed along its length
+d) None of the above
+
+Ans : b
+
+The intrinsic semiconductor becomes an insulator at
+a) 0°C
+
+b) 0K
+
+Ans : b
+
+c) 300K
+
+d) —100°C
+
+Difference in the variation of resistance with temperature in a metal arises essentially due
+to the difference in
+a)type of bonding
+b)crystal structure
+c)scattering mechanism with temperature
+d) number of charge carriers with temperature
+
+Ans : c
+
+The difference in the variation of resistance with temperature in
+semiconductor arises essentially due to the difference in
+a) type of bonding
+b) crystal structure
+c) scattering mechanism with temperature
+d) number of charge carriers with temperature
+
+Ans : d
+
+The temperature coefficient of the resistance of semiconductors is
+always
+a) positive
+
+b) negative
+
+c) zero
+
+d) infinite
+
+Ans : b
+
+Electrical conductivity of insulators is of the order of _____________.
+a) 10-10(Ω-mm)-1
+b) 10-10(Ω-cm)-1
+c) 10-10(Ω-m)-1
+d) 10-8(Ω-m)-1
+
+Ans : a
+
+Unit for electric field strength is
+a) A/cm2
+
+b) mho/meter
+
+c) cm2/V.s
+
+d) V/cm
+
+Ans : d
+
+If the temperature of an extrinsic semiconductor is increased so that the intrinsic
+carrier concentration is doubled, then:
+a) The minority carrier density doubles
+b) The majority carrier density doubles
+c) Both majority and minority carrier densities double
+d) None of the above
+
+Ans : a
+
+The conductivity of an intrinsic semiconductor is given by (symbols have
+the usual meanings):
+a) σi = eni2 (µn – µp)
+b) σi = eni (µn – µp)
+c) σi = eni (µn + µp)
+d) None of the above
+
+Ans : c
+
+In a p-type semiconductor, the conductivity due to holes (σp) is equal to (e is the charge of hole, µp is the hole
+mobility, p0 is the hole concentration):
+a) p0.e/µp
+b) µp/p0.e
+c) p0.e.µp
+
+d) None of the above
+
+Ans : c
+
+If a bound electron moves towards right and combines with a hole,
+the hole ………
+a) moves towards right
+b) moves towards left
+c) remains at the same place
+d)
+
+is neutralized
+
+Ans : b
+
+In an electric field, an electron initially at rest will move ………
+a) in the direction of electric field
+b) opposite to the direction of electric field
+c) perpendicular to the direction of electric field
+d) none of the above
+
+Ans : b
+
+The amount of charge flowing through unit cross section area per unit time is known as …………
+a) current
+b) current density
+c) conductance
+d) resistance
+
+Ans : b
+
+What is the conductivity of semiconductor if free electron density =
+5x1012/cm3 and hole density = 8x1013/cm3 ? [μe = 2.3 and μh = 0.01 in SI
+units]
+
+a) 5.634
+
+b) 1.968
+
+Ans : b
+
+c) 3.421
+
+d) 8.964
+
+

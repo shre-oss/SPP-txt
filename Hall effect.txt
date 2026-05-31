@@ -1,0 +1,126 @@
+Electrical Properties of
+Semiconductors and Hall effect
+
+Physical Parameters of Semiconductors
+•
+
+A few electrical parameters
+•
+
+Defining mobility
+•
+
+Edwin Herbert Hall (1855 – 1938): He was an
+American Physicist. He obtained degree in Johns
+Hopkins University. He was later appointed as
+Professor of Physics in Harvard university. While
+doing experimental work during Ph.D, he discovered
+(at the age of 24) that when a current carrying
+semiconductor (and even some conductors) is exposed
+to a transverse magnetic field, a voltage appears across
+its faces. This effect now called Hall effect was
+published by him in a reputed American journal. As we
+shall see it further, Hall effect has some important
+practical applications. Two special cases of Hall effect
+have also been discovered. These are Anomalous Hall
+effect and Quantum Hall effect (Klaus von Klitzing:
+Nobel prize in Physics in 1985).
+
+Hall effect
+Can we identify whether a semiconductor is of P type or N type?
+When a current carrying specimen is exposed to a magnetic field, then a voltage
+is generated in a direction perpendicular to both current and the magnetic field
+A charge carrier moving in X direction when subjected to a magnetic field in Z direction
+experiences a force in Y direction
+
+Electro has negative charge
+
+Hall effect
+
+This will create a Hall force given by
+This force will act in +Y direction (the electrons piled up at a lower surface will repel the
+remaining electrons in + Y direction This force will gradually increase and eventually
+counterbalance the downward magnetic force This is equilibrium at which the Hall voltage
+will be saturated
+
+Hall effect
+
+Hall coefficient determines the sensitivity of specimen to Hall effect
+Hall coefficient of semiconductors is stronger than that of metals
+Element
+Na
+
+-2.5
+
+K
+
+-4.2
+
+Cu
+
+-0.55
+
+Ag
+
+-0.84
+
+Al
+
+-0.30
+
+Au
+
+-0.71
+
+Be
+
+2.4
+
+Zn
+
+0.33
+
+Cd
+
+0.6
+
+Sb
+
+230
+
+Co
+
+-1.33
+
+Bi
+
+-100
+
+Ni
+
+-0.61
+
+Pt
+
+-0.23
+
+Hall coefficient of some metals is positive.. This
+is how holes were discovered
+
+Hall effect in P type semiconductors Hall voltage is opposite to that of N type specimen
+
+Applications of Hall effect
+•
+
+Electrons deflect down
+Holes also deflect down
+
+Hall effect apparatus
+
+Hall effect sensors
+
+Hall effect-Guassmeter
+
+Hall effect-Current meter
+
+
